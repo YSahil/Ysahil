@@ -14,6 +14,11 @@
     <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
       <path d="M 25 0 L 0 0 0 25" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
     </pattern>
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
   </defs>
 
   
@@ -37,13 +42,14 @@
   </path>
 
   
-  <text x="40" y="108" fill="#ffffff" font-family="&#39;Segoe UI&#39;, Ubuntu, monospace" font-weight="700" font-size="42" letter-spacing="1.5">
-    SAHIL YADAV
+ <!-- Main Title: Gradient Block -->
+  <text x="40" y="110" fill="url(#titleGrad)" font-family="'Arial Black', Impact, 'Segoe UI', sans-serif" font-weight="900" font-size="50" letter-spacing="-0.5">
+    SAHIL YADAV<tspan fill="#39d353">.</tspan>
   </text>
 
-  
-  <text x="42" y="138" fill="#39d353" font-family="monospace" font-size="15">
-    &gt; B.Tech CSE @ NIELIT Aurangabad  |  OS • Embedded • DSA
+  <!-- Subtitle -->
+  <text x="42" y="138" fill="#8b949e" font-family="monospace" font-size="13" letter-spacing="1.5">
+    [ OS ] · [ EMBEDDED ] · [ DSA ] — NIELIT AURANGABAD
   </text>
 
   
