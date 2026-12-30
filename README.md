@@ -25,14 +25,15 @@
 
 ---
 
-### 👨‍💻 About Me
+### `> whoami`
 
-```cpp
-class SahilYadav {
-public:
-    string role       = "B.Tech CSE Undergrad @ NIELIT Aurangabad";
-    string focus      = "OS Internals, Computer Architecture & Embedded Systems";
-    vector<string> stack = {"C++", "C", "Python", "Java", "Assembly (8085/8086)", "HTML/JS"};
-    vector<string> hardware = {"ESP32", "Arduino", "Raspberry Pi 4", "LabVIEW / NI-DAQ"};
-    string hobby      = "Chess, Basketball & Progression Fantasy Web Novels";
-};
+```bash
+sahil@nielit:~$ cat profile.json
+{
+  "name": "Sahil Yadav",
+  "institution": "NIELIT Aurangabad (B.Tech CSE)",
+  "role": "MyGov Campus Ambassador",
+  "interests": ["Operating Systems", "Computer Architecture", "Embedded Systems", "CP"],
+  "hardware": ["ESP32", "Arduino", "Raspberry Pi 4", "NI USB-6211 DAQ"],
+  "downtime": ["Chess", "Basketball", "Progression Fantasy Novels"]
+}
