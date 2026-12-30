@@ -18,7 +18,7 @@
   <a href="https://leetcode.com/sahilyadav2967">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
-  <a href="https://codeforces.com/TLE_priest">
+  <a href="https://codeforces.com/profile/TLE_priest">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
   </a>
 </p>
