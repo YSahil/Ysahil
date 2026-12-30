@@ -32,8 +32,8 @@ sahil@nielit:~$ cat profile.json
 {
   "name": "Sahil Yadav",
   "institution": "NIELIT Aurangabad (B.Tech CSE)",
-  "role": "MyGov Campus Ambassador",
+  "role": "Technical Head (Coding Club{ENIGMA})",
   "interests": ["Operating Systems", "Computer Architecture", "Embedded Systems", "CP"],
-  "hardware": ["ESP32", "Arduino", "Raspberry Pi 4", "NI USB-6211 DAQ"],
+  "hardware": ["ESP32", "Arduino", "Raspberry Pi 4"],
   "downtime": ["Chess", "Basketball"]
 }
