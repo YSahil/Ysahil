@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Sahil%20Yadav&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=B.Tech%20CSE%20@%20NIELIT%20Aurangabad%20|%20Systems,%20Embedded%20&%20DSA&descAlignY=52&descSize=16" width="100%"/>
+  <img src="./banner.svg" width="100%" alt="Sahil Yadav Banner" />
 </div>
 
 <!-- Typing SVG -->
