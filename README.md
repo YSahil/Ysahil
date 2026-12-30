@@ -35,5 +35,5 @@ sahil@nielit:~$ cat profile.json
   "role": "MyGov Campus Ambassador",
   "interests": ["Operating Systems", "Computer Architecture", "Embedded Systems", "CP"],
   "hardware": ["ESP32", "Arduino", "Raspberry Pi 4", "NI USB-6211 DAQ"],
-  "downtime": ["Chess", "Basketball", "Progression Fantasy Novels"]
+  "downtime": ["Chess", "Basketball"]
 }
